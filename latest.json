@@ -1,8 +1,8 @@
 {
-  "version": 1944,
-  "versionName": "2.2.0",
+  "version": 1945,
+  "versionName": "2.3.0",
   "enforce": false,
   "link": "https://github.com/SYSU-Tang/Sysuer/releases/latest/download/app-release.apk",
-  "description": "### 2.1.1->2.2.0\n\n- 面板 新增时间线表\n- 待办 支持添加附件\n- 图片 支持自由查看\n- 资讯 砍掉过渡动画避\n- 雨课堂 支持下载课件\n- 课表 微调UI\n- 资料 收录`OpenISE`\n- 修复 下载和打开文件报错",
+  "description": "### 2.2.0->2.3.0\n\n- 主题 新增 Miuix 与 COUI 界面风格支持\n- 布局 适配横屏左侧导航栏与多面板布局\n- 性能 大幅优化冷启动速度并修复多处内存占用与泄漏问题\n- 设置 新增「遥测功能」开关（Firebase 延迟按需初始化）\n- 面板 改造为 LazyColumn 懒加载；服务数据异步加载并自动适配应用语言\n- 资讯 重构富文本渲染与 HTML 转 Markdown\n- 修复 浏览器、雨课堂课件下载、课表与多页面若干问题\n- 依赖 升级 `fastjson2`、`okio`、`multiplatform-markdown-renderer` 等库",
   "previewLink": null
 }
