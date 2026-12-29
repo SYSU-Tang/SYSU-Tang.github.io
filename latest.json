@@ -1,8 +1,8 @@
 {
-  "version": 1945,
-  "versionName": "2.3.0",
+  "version": 1946,
+  "versionName": "2.4.0",
   "enforce": false,
   "link": "https://github.com/SYSU-Tang/Sysuer/releases/latest/download/app-release.apk",
-  "description": "### 2.2.0->2.3.0\n\n- 主题 新增 Miuix 与 COUI 界面风格支持\n- 布局 适配横屏左侧导航栏与多面板布局\n- 性能 大幅优化冷启动速度并修复多处内存占用与泄漏问题\n- 设置 新增「遥测功能」开关（Firebase 延迟按需初始化）\n- 面板 改造为 LazyColumn 懒加载；服务数据异步加载并自动适配应用语言\n- 资讯 重构富文本渲染与 HTML 转 Markdown\n- 修复 浏览器、雨课堂课件下载、课表与多页面若干问题\n- 依赖 升级 `fastjson2`、`okio`、`multiplatform-markdown-renderer` 等库",
+  "description": "### 2.3.0->2.4.0\n\n- 风格 支持 HyperOS 4 玻璃风格、共享元素动画开关与远程通知条\n- 优化 远程通知源迁移至 `sysuer-website`，支持内测通知过滤\n- 界面 优化统一弹窗动作布局与考试周首页卡片\n- 浏览器 遇到非 HTTP(S) 链接时弹出 Snackbar 询问后再跳转外部应用\n- 水电费 充值弹窗费用仅允许输入小数（最多两位小数）并修复浮点精度\n- 服务 更新校园公共资料链接并新增「鸭大公共资料」\n- 重构 全面使用 `kotlinx.serialization.json` 替代 `fastjson2`、`ksoup` 替代 `jsoup`，完成全量 `JsonNull` 安全化修复，安装包体积减小约 451 KB\n- 修复 体测成绩页面并发登录导致的 DataStore 崩溃与考试页面 `null` 字段闪退",
   "previewLink": null
 }
