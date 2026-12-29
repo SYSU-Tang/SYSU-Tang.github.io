@@ -4,5 +4,10 @@
   "enforce": false,
   "link": "https://github.com/SYSU-Tang/Sysuer/releases/latest/download/app-release.apk",
   "description": "### 2.4.0->2.4.1\n\n- 通知 新增远程通知路由 `leave_return_registration` / `leave_return`，支持从首页通知一键跳转元旦假期去向登记与返校报到页面",
-  "previewLink": null
+  "previewLink": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.4.3-beta/app-release.apk",
+  "isBeta": true,
+  "generationVersion": 2,
+  "majorVersion": 4,
+  "minorVersion": 3,
+  "previewDescription": "### 2.4.1->2.4.3-beta\n\n- **服务页**：\n  - 为 Material 3、Miuix（HyperOS 3）、HyperOS 4 玻璃态与 COUI 设计各自原生风格的服务分组卡片\n  - 在搜索栏右侧新增排序与布局菜单按钮，支持切换**分类 / 字母**排序以及**跟随主题 / 流体 / 双栏 / 网格 / 列表**五种布局\n  - 新增仅在滚动、聚焦或拖动时显示的右侧快速滑动索引条（COUI 使用原生 `AlphabetIndexBar`），支持中文拼音首字母与收藏星标跳转\n- **设计组件与修复**：\n  - `DesignBreadcrumb` 接入 Miuix / COUI 原生 `BreadcrumbBar`，完成体育场馆面包屑主题适配\n  - `DesignCard`、`DesignVerticalDivider`、`DesignCircularProgressIndicator`、`DesignLinearProgressIndicator`、`DesignFloatingToolbar` 等组件升级为对应主题原生组件\n  - 修复 COUI 下圆形进度条因固定尺寸与暗色默认值导致进度不可见的问题\n  - 修复 COUI（API 34+）搜索栏未渲染右侧操作按钮的问题\n  - 优化选课/预览/已选页面筛选栏的间距与边距\n- **首页通知**：\n  - 通知条完整显示标题，内容支持行内 Markdown 单行预览渲染\n  - 去除远程通知路由白名单限制，改用反射解析 `NavKey`（已补齐 ProGuard keep 规则）\n- **AI / MCP 基础设施**：\n  - 新增独立 `SysuerCli` 与 `SysuerMcp`（统一 8 字段 JSON 响应信封，覆盖 13 个校园系统共 170 个端点）\n  - 内置面向 Agent 的 `assets/skills/sysuer-mcp/` 技能规范与 `v2.0.0` 端点清单"
 }
