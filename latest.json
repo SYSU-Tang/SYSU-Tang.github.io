@@ -4,10 +4,10 @@
   "enforce": false,
   "link": "https://github.com/SYSU-Tang/Sysuer/releases/latest/download/app-release.apk",
   "description": "### 2.5.0->2.6.0\n\n- **课堂派完整复刻**：\n  - 支持登录与多账户管理、课程列表、资料文件夹面包屑浏览与批量下载（`FloatingToolbar`）\n  - 支持作业详情、我的答案、附件上传与提交、评论互动与点赞、公告、互动话题、考勤签到与课程成绩查询\n- **雨课堂全面升级**：\n  - 完整复刻课程详情各标签页：课程信息、线上学习日志筛选、学习内容、未完成（全部/未超时/已超时 live 计数）、讨论区（筛选/关键词防抖搜索/详情与评论）、公告、分组、错题集、成绩单与学习资料\n  - 新增试卷封面与试卷题目加载，支持批量下载工具栏；账户管理页改为仅二维码扫码登录并展示当前账户信息\n  - **纯 Compose 原生作业/试卷渲染**：彻底移除 WebView，内置纯 Kotlin 动态混淆字体加载器（支持 TTF/OTF/TTC 与 WOFF1，WOFF2 提供浏览器打开提示），解决无法上滑、闪退与白底问题\n- **本地 MCP 服务与开发者模式**：\n  - 开发者模式新增仅绑定 `127.0.0.1` 的 JSON-RPC 2.0 Streamable HTTP 本地 MCP 服务（`McpForegroundService` 前台服务托管），支持端口、仅只读模式与可选 Bearer Token\n  - `SysuerCli` 补充 `external` 外部端点、WebVPN 回滚与断连重试\n  - MCP 端点注册表升级至 **Schema 3.0.0** 并更新至 **214** 个去重端点（177 只读 / 37 写操作）：新增雨课堂 18 个端点并登记课堂派 25 个目录端点，同步更新 `SysuerMcp.kt`、`assets/skills/sysuer-mcp/endpoints.json`、`SKILL.md` 与 `docs/sysuer_mcp_endpoints.json`\n- **桌面小组件与多语言**：\n  - 重新设计 4 款桌面小组件布局与背景样式，适配 Material You 动态取色（API 31+）、深浅色主题与多系统桌面启动器\n  - 全量 `Activity` 支持语言切换无需 `recreate()`，收藏与首页仪表盘服务项随语言实时更新\n  - 重写 `README.md` 并补充本地 MCP 快速接入指南\n- **体验优化与 Bug 修复**：\n  - 内置浏览器支持将本机 Cookie 同步到浏览器；个人账户操作迁移至卡片下方并支持新增、编辑、删除、禁用、激活\n  - 评教页面引入面包屑导航；更新日志支持选中文本；清单补充 `JSEditorActivity`\n  - 统一 Material 3 / Miuix / COUI 弹窗与 BottomSheet 内边距规范（保持 `CouiGroup`）\n  - 修复服务界面从子页面返回时滚动位置重置回顶部的问题\n  - 修复内置浏览器打开 `explore.sysu.edu.cn` 等依赖 `100vh` 布局网页时显示空白的问题（延迟首屏加载至 WebView 非零尺寸布局完成后）\n  - 修复雨课堂未登录时重复重试登录、未跳转登录页、我的答案图片/附件未正确显示及教师评语显示 `{}` 的问题\n  - 修复脚本详情页匹配/排除规则多余双引号问题（统一 `asStringOrEmpty()`）\n  - 修复日历控件 `LunarUtil` 腊月三十溢出闪退与 Miuix `MenuPreference` 菜单未弹出问题",
-  "previewLink": null,
-  "isBeta": false,
+  "previewLink": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.6.1-beta/app-release.apk",
+  "isBeta": true,
   "generationVersion": 2,
   "majorVersion": 6,
-  "minorVersion": 0,
-  "previewDescription": null
+  "minorVersion": 1,
+  "previewDescription": "### 2.6.0->2.6.1-beta\n\n- **统一作业聚合与筛选**：\n  - 作业页按**在线教学平台 / 课堂派 / 雨课堂**分组展示，新增**全部 / 未过期 / 已过期**筛选栏与状态徽标\n  - 作业设置改用**课程选择弹窗**（超过 5 门支持搜索，确认后一次性生效），仅顺序查询已选课程，去除全量并发扫描\n  - **修复课堂派与雨课堂作业未列出**：课堂派改用 `/FutureV2/CourseMeans/getCourseContent`（`contenttype=4`）拉取全部状态作业并展示批改/提交状态；雨课堂新增章节树（`course_chapter`）作业/试卷拉取并与 `todo_list` 合并补全截止时间与过期状态，兜底学习日志不再过滤已完成项\n- **课堂派课程详情**：\n  - 新增**学情分析**板块（居中 `FlowRow`、可选文本、图例右置、左右对比进度条）\n  - 修复**考勤**（切换至 `SummaryApi/attence` 与 `getNotFinishAttence`）与**成绩**（接入 `getGradeModuleList` / `getStudentGradeInfo` / `getStudentGradeProportionList`）未加载问题\n  - 作业卡片改用 `Preference`，多处卡片统一改用原生 `Card(onClick = ...)` 修复点击波纹\n- **应用内更新与 SHA-256 校验**：\n  - GitHub APK 下载支持安装前 **SHA-256 校验**\n  - 更新页与更新弹窗发现新版本时统一标题，优化底部按钮布局，主按钮按本地文件校验状态自动切换为「立即安装」/「在 APP 内下载」/「下载中 进度/总大小」并附带进度条\n- **浏览器与 Cookie 同步**：\n  - 新增 `assets/cookie-sync.user.js` 与 `GM_syncCookies`，支持登录页 Snackbar 询问按需同步本机 Cookie 到浏览器\n  - 解耦 HTTP `CookieStore` 与 WebView，不再自动写入浏览器 Cookie，修复 `Path=/` 与课堂派 Token 同步"
 }
